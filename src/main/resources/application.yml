@@ -1,0 +1,28 @@
+server:
+  port: 8088
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/game
+    username: dev
+    password: devpass
+    hikari:
+      maximum-pool-size: 10
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+      hibernate.jdbc.lob.non_contextual_creation: true
+
+spring.jpa.open-in-view: false
+
+jwt:
+  hs256: sF82ksxLqC1!@#98ZpQeR7vTmNnYtWx5
+  issuer: qi-bot
+
+  
+train:
+  exp-multiplier: 2.0
